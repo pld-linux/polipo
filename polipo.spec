@@ -1,17 +1,16 @@
 Summary:	Polipo - a caching web proxy
 Summary(pl.UTF-8):	Polipo - mały serwer cache-proxy
 Name:		polipo
-Version:	1.0.4
-Release:	4
+Version:	1.1.1
+Release:	1
 License:	MIT
 Group:		Networking/Daemons
-Source0:	http://www.pps.jussieu.fr/~jch/software/files/polipo/%{name}-%{version}.tar.gz
-# Source0-md5:	defdce7f8002ca68705b6c2c36c4d096
+Source0:	https://www.irif.fr/~jch/software/files/polipo/%{name}-%{version}.tar.gz
+# Source0-md5:	86939e331e656f638271f578b6e3f893
 Source1:	%{name}.init
 Source2:	%{name}.sysconfig
 Patch0:		%{name}-Makefile.patch
-URL:		http://www.pps.jussieu.fr/~jch/software/polipo/
-BuildRequires:	autoconf
+URL:		https://www.irif.fr/~jch/software/polipo/
 BuildRequires:	rpmbuild(macros) >= 1.268
 BuildRequires:	texinfo
 Requires(post,preun):	/sbin/chkconfig

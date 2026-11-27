@@ -1,5 +1,5 @@
---- Makefile	2008-01-19 19:32:59.239742634 +0100
-+++ polipo-1.0.4/Makefile	2008-01-19 19:57:15.435951943 +0100
+--- a/Makefile	2026-11-27 15:40:35.396666666 +0100
++++ b/Makefile	2026-11-27 15:40:35.440492859 +0100
 @@ -1,7 +1,7 @@
  PREFIX = /usr/local
  BINDIR = $(PREFIX)/bin
@@ -10,16 +10,16 @@
  LOCAL_ROOT = /usr/share/polipo/www
  DISK_CACHE_ROOT = /var/cache/polipo
  
-@@ -13,7 +13,7 @@
+@@ -12,7 +12,7 @@
+ # To compile with GCC:
  
  # CC = gcc
- # CDEBUGFLAGS = -Os -g -Wall -std=gnu99
--CDEBUGFLAGS = -Os -g -Wall
-+# CDEBUGFLAGS = -Os -g -Wall
- # CDEBUGFLAGS = -Os -Wall
- # CDEBUGFLAGS = -g -Wall
+-CDEBUGFLAGS = -Os -g -Wall -fno-strict-aliasing
++CDEBUGFLAGS = -fno-strict-aliasing
  
-@@ -63,7 +63,7 @@
+ # To compile on a pure POSIX system:
+ 
+@@ -60,7 +60,7 @@
  
  DEFINES = $(FILE_DEFINES) $(PLATFORM_DEFINES)
  
@@ -28,7 +28,7 @@
  
  SRCS = util.c event.c io.c chunk.c atom.c object.c log.c diskcache.c main.c \
         config.c local.c http.c client.c server.c auth.c tunnel.c \
-@@ -102,7 +102,7 @@
+@@ -99,7 +99,7 @@
  	mkdir -p $(TARGET)$(INFODIR)
  	cp -f polipo.man $(TARGET)$(MANDIR)/man1/polipo.1
  	cp polipo.info $(TARGET)$(INFODIR)/
